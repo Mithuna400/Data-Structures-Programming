@@ -17,4 +17,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/1588-sum-of-all-odd-length-subarrays) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
