@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0004-median-of-two-sorted-arrays) |
+| [0283-move-zeroes](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0724-find-pivot-index) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/1732-find-the-highest-altitude) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0344-reverse-string) |
 ## String
 |  |
