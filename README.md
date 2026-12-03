@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0004-median-of-two-sorted-arrays) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0977-squares-of-a-sorted-array) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0977-squares-of-a-sorted-array) |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0004-median-of-two-sorted-arrays) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Divide and Conquer
 |  |
 | ------- |
