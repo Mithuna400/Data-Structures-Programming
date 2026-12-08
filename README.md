@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0009-palindrome-number) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2235-add-two-integers](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/2235-add-two-integers) |
 ## Two Pointers
