@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0009-palindrome-number) |
+| [0412-fizz-buzz](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2235-add-two-integers](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/2235-add-two-integers) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0412-fizz-buzz) |
 ## Hash Table
 |  |
 | ------- |
@@ -63,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Mithuna400/Data-Structures-Programming/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
